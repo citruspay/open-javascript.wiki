@@ -5,11 +5,19 @@ Signatures are [HMAC-SHA1](http://en.wikipedia.org/wiki/Hash-based_message_authe
 
 
 # Request signature
+This is the HMAC-SHA1 of the string
 ```
 merchantAccessKey=<access_key>&transactionId=<order_id>&amount=<order_amount>
 ```
+where:
+* `<access_key>` is your "merchant access key"
+* `<order_id>` is your order (or transaction) identifier
+* `<order_amount>` is the numeric value of the amount of your order (or transaction)
 
 # Response signature
+This is the HMAC-SHA1 of the string
 ```
 <TxId><TxStatus><amount><pgTxnNo><issuerRefNo><authIdCode><firstName><lastName><pgRespCode><addressZip>
 ```
+where `<param>` is the value of the parameter named `param` in the response posted by CitrusPay to your "return URL".
+
