@@ -38,7 +38,7 @@ where
 * `merchantTxnId` is your order (or transaction) identifier
 * `amount.currency` must be "INR"
 * `amount.value` is the amount of your order (or transaction); format must be identical to the one passed to signature algorithm on your server (i.e. if you have generated signature with amount equals to "1", then `amount.value` must be "1"; if you have generated signature with amount equals to "1.00", then `amount.value` must be "1.00")
-* `returnUrl`
+* `returnUrl` the URL to which CitrusPay payment gateway will have the customer's browser POST the result of the payment processing when complete; we advise to use a HTTPS URL
 * `merchantAccessKey`
 * `requestSignature`
 * `userDetails` is self explaining ;)
