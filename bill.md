@@ -35,9 +35,9 @@ A bill is a JSON or JavaScript objects that contains data about your order (or t
 }
 ```
 where
-* `merchantTxnId`
+* `merchantTxnId` is your order (or transaction) identifier
 * `amount.currency` must be "INR"
-* `amount.value`
+* `amount.value` is the amount of your order (or transaction); format must be identical to the one passed to signature algorithm on your server (i.e. if you have generated signature with amount equals to "1", then `amount.value` must be "1"; if you have generated signature with amount equals to "1.00", then `amount.value` must be "1.00")
 * `returnUrl`
 * `merchantAccessKey`
 * `requestSignature`
