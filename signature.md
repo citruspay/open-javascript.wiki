@@ -8,3 +8,8 @@ Signatures are [HMAC-SHA1](http://en.wikipedia.org/wiki/Hash-based_message_authe
 ```
 merchantAccessKey=<access_key>&transactionId=<order_id>&amount=<order_amount>
 ```
+
+# Response signature
+```
+<TxId><TxStatus><amount><pgTxnNo><issuerRefNo><authIdCode><firstName><lastName><pgRespCode><addressZip>
+```
