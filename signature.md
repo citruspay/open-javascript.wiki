@@ -6,5 +6,5 @@ Signatures are [HMAC-SHA1](http://en.wikipedia.org/wiki/Hash-based_message_authe
 
 # Request signature
 ```
-merchantAccessKey=<your_access_key>&transactionId=<your_order_id>&amount=<your_order_amount>
+merchantAccessKey=<access_key>&transactionId=<order_id>&amount=<order_amount>
 ```
