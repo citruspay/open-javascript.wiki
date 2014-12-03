@@ -1,1 +1,1 @@
-Welcome to the open-javascript wiki!
+Detailed documentation on `citrus.js` integration.
