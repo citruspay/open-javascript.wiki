@@ -1,7 +1,7 @@
 Payment Bill
 ============
 
-A bill is a JSON or JavaScript objects that contains data about your order (or transaction), your customer, as well as processing related information. It has the following format:
+A bill is a JSON or JavaScript objects that contains data about your order (or transaction), your customer, as well as processing related information. It has the following format
 ```json
 {
 	"merchantTxnId": "ORDER_846BCE",
@@ -34,3 +34,12 @@ A bill is a JSON or JavaScript objects that contains data about your order (or t
 	}
 }
 ```
+where
+* `merchantTxnId`
+* `amount.currency` must be "INR"
+* `amount.value`
+* `returnUrl`
+* `merchantAccessKey`
+* `requestSignature`
+* `userDetails` is self explaining ;)
+* `customParameters`
