@@ -34,3 +34,20 @@ hmac.update('foo bar');
 var signature = hmac.digest('hex');
 console.log(signature);
 ```
+## Java
+```java
+import javax.crypto.Mac;
+import javax.crypto.spec.SecretKeySpec;
+import java.security.Key;
+import javax.xml.bind.DatatypeConverter;
+...
+Mac hmac = Mac.getInstance("HmacSHA1");
+Key key = new SecretKeySpec(
+    "647c4c37ce8d84d09c83f836faf97aae722e716a".getBytes(),
+    "HmacSHA1");
+hmac.init(key);
+hmac.update("foo bar".getBytes());
+String signature = DatatypeConverter.printHexBinary(hmac.doFinal());
+signature = signature.toLowerCase();
+System.out.println(signature);
+```
