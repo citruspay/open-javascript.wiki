@@ -21,3 +21,16 @@ This is the HMAC-SHA1 of the string
 ```
 where `<param>` is the value of the parameter named `param` in the response posted by CitrusPay to your "return URL".
 
+# Implementation
+Most modern platforms come with an HMAC-SHA1 implementation. The signature your are passing / receiving is actually the hexadecimal encoding of the HMAC.
+
+As an example, here is a couple of HMAC-SHA1 implementation in different programming languages, for sample "merchant secret key" `647c4c37ce8d84d09c83f836faf97aae722e716a` and signing string _"foo bar"_. Expected result being `19157bfd6eb14e50c2522631eb2dd9f978ecdb90`...
+
+## JavaScript / Node.js
+```javascript
+var crypto = require('crypto');
+var hmac = crypto.createHmac('sha1', '647c4c37ce8d84d09c83f836faf97aae722e716a');
+hmac.update('foo bar');
+var signature = hmac.digest('hex');
+console.log(signature);
+```
