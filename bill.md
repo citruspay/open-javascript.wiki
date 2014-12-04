@@ -1,5 +1,4 @@
-Payment Bill
-============
+# Payment Bill
 
 A bill is a JSON or JavaScript objects that contains data about your order (or transaction), your customer, as well as processing related information. It has the following format
 ```json
