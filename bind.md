@@ -70,7 +70,7 @@ Response
 }
 ```
 
-## Get a one-time Oauth token for bind user
+## Get a one-time OAuth token for bind user
 
 This is a webservice call
 * `protocol` _HTTPS_
