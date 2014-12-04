@@ -98,4 +98,11 @@ curl -H 'Content-Type: application/x-www-form-urlencoded' \
 
 Response
 ```json
+{
+	"access_token": "2c245c89-fed6-493c-87df-fb109974c517",
+	"token_type": "bearer",
+	"refresh_token": "cea30584-a600-4d7d-9029-56df35fb93df",
+	"expires_in": 79,
+	"scope":"merchant_wallet"
+}
 ```
