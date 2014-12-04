@@ -83,7 +83,7 @@ curl -H 'Content-Type: application/x-www-form-urlencoded' \
      -d 'client_id=citrus-test-userwallet' \
      -d 'client_secret=66683a9c74132fded36f17ae2bb8d4b1' \
      -d 'grant_type=username' \
-     -d 'username=foo@bar.com'
+     -d 'username=foo@bar.com' \
      -X POST 'https://sandboxadmin.citruspay.com/oauth/token'
 ```
 
