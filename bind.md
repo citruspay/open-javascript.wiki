@@ -31,6 +31,12 @@ curl -H 'Content-Type: application/x-www-form-urlencoded' \
 ```
 Response
 ```json
+{
+	"access_token": "10a03d9e-24ea-447e-ac8d-c2fa2f97fb69",
+	"token_type": "bearer",
+	"expires_in": 30067021,
+	"scope": "subscription"
+}
 ```
 
 ## Do the user binding
@@ -51,7 +57,7 @@ It returns an JSON object with `username` containing the bound user's CitrusPay 
 Example
 ```bash
 curl -H 'Content-Type: application/x-www-form-urlencoded' \
-     -H 'Authorization: Bearer xxxx' \
+     -H 'Authorization: Bearer 10a03d9e-24ea-447e-ac8d-c2fa2f97fb69' \
      -d 'email=foo@bar.com' \
      -d 'mobile=9876543210' \
      -X POST 'https://sandboxadmin.citruspay.com/service/v2/identity/bind'
@@ -59,6 +65,9 @@ curl -H 'Content-Type: application/x-www-form-urlencoded' \
 
 Response
 ```json
+{
+	"username": "foo@bar.com"
+}
 ```
 
 ## Get a one-time Oauth token for bind user
