@@ -4,7 +4,7 @@ Binding is a 3 steps process:
 
 1. get a subscription OAuth token for binding
 2. do the user binding
-3. get a OAuth token for user
+3. get a one-time OAuth token for bind user
 
 ## Get a subscription OAuth token
 
@@ -55,4 +55,38 @@ curl -H 'Content-Type: application/x-www-form-urlencoded' \
      -d 'email=foo@bar.com' \
      -d 'mobile=9876543210' \
      -X POST 'https://sandboxadmin.citruspay.com/service/v2/identity/bind'
+```
+
+Response
+```json
+```
+
+## Get a one-time Oauth token for bind user
+
+This is a webservice call
+* `protocol` _HTTPS_
+* `hostname` _admin.citruspay.com_ (live) or _sandboxadmin.citruspay.com_ (integration)
+* `method` _POST_
+* `path` _/oauth/token_
+* `Content-Type` _application/x-www-form-urlencoded_
+* `parameters`
+  * `client_id` your wallet oauth client id
+  * `client_secret` your wallet oauth client secret
+  * `grant_type` _username_
+  * `username` the CitrusPay username returned by the user binding
+
+The OAuth subscription token is the `access_token` attribute of the returned JSON object. This token is short lived, don't cache it.
+
+Example
+```bash
+curl -H 'Content-Type: application/x-www-form-urlencoded' \
+     -d 'client_id=citrus-test-userwallet' \
+     -d 'client_secret=66683a9c74132fded36f17ae2bb8d4b1' \
+     -d 'grant_type=username' \
+     -d 'username=foo@bar.com'
+     -X POST 'https://sandboxadmin.citruspay.com/oauth/token'
+```
+
+Response
+```json
 ```
