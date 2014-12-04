@@ -29,7 +29,9 @@ As an example, here is a couple of HMAC-SHA1 implementation in different program
 ## JavaScript / Node.js
 ```javascript
 var crypto = require('crypto');
-var hmac = crypto.createHmac('sha1', '647c4c37ce8d84d09c83f836faf97aae722e716a');
+var hmac = crypto.createHmac(
+    'sha1', 
+    '647c4c37ce8d84d09c83f836faf97aae722e716a');
 hmac.update('foo bar');
 var signature = hmac.digest('hex');
 console.log(signature);
