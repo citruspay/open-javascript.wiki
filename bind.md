@@ -22,7 +22,7 @@ This is a webservice call
 The OAuth subscription token is the `access_token` attribute of the returned JSON object.
 
 Example
-```
+```bash
 curl -H 'Content-Type=application/x-www-form-urlencoded' \
      -d 'client_id=citrus-test-subscription' \
      -d 'client_secret=824d9fdd75344ef24b3042d05e31a90d' \
