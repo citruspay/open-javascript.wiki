@@ -24,3 +24,48 @@ where
 
 # Bank codes
 This is a list of CitrusPay bank codes to use for `netbanking` payment options
+
+| code   | name                                    |
+| ------ | --------------------------------------- |
+| CID001 | ICICI Bank                              |
+| CID002 | AXIS Bank                               |
+| CID003 | Citibank                                |
+| CID004 | YES Bank                                |
+| CID005 | SBI Bank                                |
+| CID006 | Deutsche Bank                           |
+| CID007 | Union Bank                              |
+| CID008 | Indian Bank                             |
+| CID009 | Federal Bank                            |
+| CID010 | HDFC Bank                               |
+| CID011 | IDBI Bank                               |
+| CID012 | State Bank of Hyderabad                 |
+| CID013 | State Bank of Bikaner and Jaipur        |
+| CID014 | State Bank of Mysore                    |
+| CID015 | State Bank of Travancore                |
+| CID016 | Andhra Bank                             |
+| CID017 | Bank of Bahrain & Kuwait                |
+| CID018 | Bank of Baroda Corporate Accounts       |
+| CID019 | Bank of India                           |
+| CID020 | Bank of Baroda Retail Accounts          |
+| CID021 | Bank of Maharashtra                     |
+| CID022 | Catholic Syrian Bank                    |
+| CID023 | Central Bank of India                   |
+| CID024 | City Union Bank                         |
+| CID025 | Corporation Bank                        |
+| CID026 | DCB Bank ( Development Credit Bank )    |
+| CID027 | Indian Overseas Bank                    |
+| CID028 | IndusInd Bank                           |
+| CID029 | ING Vysya Bank                          |
+| CID030 | Jammu & Kashmir Bank                    |
+| CID031 | Karnataka Bank                          |
+| CID032 | Karur Vysya Bank                        |
+| CID033 | Kotak Mahindra Bank                     |
+| CID034 | Lakshmi Vilas Bank NetBanking           |
+| CID035 | Oriental Bank of Commerce               |
+| CID036 | Punjab National Bank Corporate Accounts |
+| CID037 | South Indian Bank                       |
+| CID038 | Standard Chartered Bank                 |
+| CID039 | Syndicate Bank                          |
+| CID040 | Tamilnad Mercantile Bank                |
+| CID041 | United Bank of India                    |
+| CID042 | Vijaya Bank                             |
