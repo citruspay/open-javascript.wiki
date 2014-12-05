@@ -61,9 +61,11 @@ using System.Security.Cryptography;
 using System.Text;
 using System.IO;
 ...
-byte[] key = Encoding.ASCII.GetBytes("647c4c37ce8d84d09c83f836faf97aae722e716a");
+byte[] key = Encoding.ASCII.GetBytes(
+	"647c4c37ce8d84d09c83f836faf97aae722e716a");
 HMACSHA1 hmac = new HMACSHA1(key);
-MemoryStream stream = new MemoryStream(Encoding.ASCII.GetBytes("foo bar"));
+MemoryStream stream = new MemoryStream(
+	Encoding.ASCII.GetBytes("foo bar"));
 string signature = BitConverter.ToString(hmac.ComputeHash(stream))
 	.Replace("-", "")
 	.ToLower();
