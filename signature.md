@@ -26,7 +26,7 @@ Most modern platforms come with an HMAC-SHA1 implementation. The signature your 
 
 As an example, here is a couple of HMAC-SHA1 implementation in different programming languages, for sample "merchant secret key" `647c4c37ce8d84d09c83f836faf97aae722e716a` and signing string _"foo bar"_. Expected result being `19157bfd6eb14e50c2522631eb2dd9f978ecdb90`...
 
-## JavaScript / Node.js
+## Node.js
 ```javascript
 var crypto = require('crypto');
 var hmac = crypto.createHmac(
@@ -52,4 +52,19 @@ hmac.update("foo bar".getBytes());
 String signature = DatatypeConverter.printHexBinary(hmac.doFinal());
 signature = signature.toLowerCase();
 System.out.println(signature);
+```
+
+# csharp
+```cs
+using System;
+using System.Security.Cryptography;
+using System.Text;
+using System.IO;
+...
+byte[] key = Encoding.ASCII.GetBytes("647c4c37ce8d84d09c83f836faf97aae722e716a");
+HMACSHA1 hmac = new HMACSHA1(key);
+MemoryStream stream = new MemoryStream(Encoding.ASCII.GetBytes("foo bar"));
+string signature = BitConverter.ToString(hmac.ComputeHash(stream))
+	.Replace("-", "")
+	.ToLower();
 ```
