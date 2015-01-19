@@ -15,7 +15,7 @@ Payment options is a JSON or JavaScript object that specifies the mode of paymen
 where
 * `mode` is `card` for credit / debit card, `netbanking` for netbanking or `token` for credit / debit card saved with Citrus Wallet
 * `cardNumber` the credit / debit card number (PAN) when `mode` is `card`
-* `cardHolder` the name on the credit / debit card when `mode` is `card`
+* `cardHolder` the name on the credit / debit card when `mode` is `card`, or the Citrus username of the Citrus Cash owner when `mode` is `prepaid`
 * `cardExpiry` the credit / debit expiry date (in format 'mm/yy' or 'mm/yyyy') when `mode` is `card`
 * `cardCvv` the 3 or 4 digits security number at the back of the credit / debit card when `mode` is `card`
 * `bankCode` the [CitrusPay code](#bank-codes) for the bank when `mode` is `netbanking`
